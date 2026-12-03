@@ -1,0 +1,6 @@
+{
+  "name": "MerryBooth — Christmas Photobooth",
+  "description": "Interactive Christmas Photobooth with live webcam capture, chroma key holiday frames, drag-and-drop Christmas stickers, custom backgrounds, and high-resolution PNG downloads.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

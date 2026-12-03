@@ -1,0 +1,74 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --color-pine: #12372A;
+  --color-pine-deep: #0D291F;
+  --color-crimson: #B91C2E;
+  --color-crimson-hover: #991625;
+  --color-cream: #FAF5EB;
+  --color-gold: #E2B45A;
+}
+
+@layer base {
+  body {
+    font-family: var(--font-sans);
+    background-color: #FAF5EB;
+    color: #153027;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-serif);
+    text-wrap: balance;
+  }
+}
+
+@keyframes flashPulse {
+  0% { opacity: 0.95; }
+  100% { opacity: 0; }
+}
+
+.animate-shutter-flash {
+  animation: flashPulse 360ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@keyframes countdownPop {
+  0% {
+    opacity: 0;
+    transform: scale(1.35);
+  }
+  25% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  85% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  100% {
+    opacity: 0.4;
+    transform: scale(0.9);
+  }
+}
+
+.animate-countdown-pop {
+  animation: countdownPop 950ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* Custom subtle scrollbars for sticker & frame trays */
+.tray-scroll::-webkit-scrollbar {
+  height: 6px;
+  width: 6px;
+}
+.tray-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+.tray-scroll::-webkit-scrollbar-thumb {
+  background: rgba(18, 55, 42, 0.18);
+  border-radius: 9999px;
+}
+.tray-scroll::-webkit-scrollbar-thumb:hover {
+  background: rgba(18, 55, 42, 0.32);
+}
